@@ -127,7 +127,7 @@ function Dial({ sel }: { sel: Item }) {
     const ranAlongside = (i: Item) => startOf(i) < endOf(sel) && startOf(sel) < endOf(i);
 
     return (
-        <svg viewBox="0 8 320 286" role="img" aria-label={`Every project as a ring on a timeline, with ${sel.name} highlighted`} className="w-80 max-w-full">
+        <svg viewBox="0 8 328 286" role="img" aria-label={`Every project as a ring on a timeline, with ${sel.name} highlighted`} className="w-80 max-w-full">
             <path d={`M${polar(44, angleOf(YEAR_2026))}L${polar(OUTER_RING + 4, angleOf(YEAR_2026))}`} stroke="var(--color-faint)" />
             {items.map((i) => (
                 <path

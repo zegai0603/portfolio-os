@@ -27,7 +27,7 @@ export const contact = {
 };
 
 // Bump `to` when updating the site: "present" items run up to it.
-export const axis = { from: "2025-06", to: "2026-11" };
+export const axis = { from: "2025-06", to: "2026-12" };
 
 const COMPANY = "Company code, so there is no public repo.";
 const NOT_PUBLIC = "The code isn't public.";
@@ -83,6 +83,27 @@ export const items: Item[] = [
     ],
     links: [],
     note: COMPANY,
+  },
+  {
+    id: "engine",
+    lane: "projects",
+    name: "LLM Inference Engine",
+    when: "Dec 2026",
+    what: "A small engine that runs Qwen2.5-0.5B from scratch in PyTorch, with a streaming terminal chat.",
+    start: "2026-12",
+    end: "2026-12",
+    bits: [
+      "Forward pass, KV cache, sampling and chat template without Hugging Face’s model code",
+      "Matches the reference model’s logits to within 0.00036, on CPU and Apple GPU",
+      "Generates 4–7x faster with the KV cache than without it",
+      "Queueing the next step before reading the last token made the GPU path 1.4–1.7x faster",
+      "Still 8–13% slower than Hugging Face transformers on the GPU, mostly because attention is written out by hand",
+      "Claude wrote the code; I questioned the results and dug into the numbers that didn’t add up",
+    ],
+    links: [{ label: "GitHub", url: "https://github.com/zegai0603/qwen-inference-engine" }],
+    images: [
+      { src: "/images/inference-engine/decode-speed.svg", alt: "What the KV cache is worth: 23 to 104 tokens a second on an M5 Pro, against 113 for Hugging Face transformers" },
+    ],
   },
   {
     id: "scrooge",

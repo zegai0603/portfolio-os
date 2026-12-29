@@ -119,7 +119,7 @@ export const items: Item[] = [
       "Every mistake goes into a ranked list, and the next paper is built from the top one",
       "A weak spot only counts as fixed after you get it right twice in a row on new questions",
       "I built it for my own internship prep. Most of my list is still open, which is a bit painful to look at :(",
-      "Claude wrote most of the code; I used it for my own practice and changed the rules when it was not helping me learn",
+      "I used it for my own practice and changed the rules when it was not helping me learn",
     ],
     links: [{ label: "GitHub", url: "https://github.com/zegai0603/weakspot" }],
     images: [

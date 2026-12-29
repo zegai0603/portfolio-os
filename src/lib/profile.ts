@@ -106,6 +106,28 @@ export const items: Item[] = [
     ],
   },
   {
+    id: "weakspot",
+    lane: "projects",
+    name: "Weakspot",
+    when: "Sep 2026 – Present",
+    what: "A free practice tool for students preparing for tech internships. It tracks what you get wrong and keeps testing you on it.",
+    start: "2026-09",
+    end: "present",
+    bits: [
+      "Do a paper in the browser, and your code runs against example and hidden tests",
+      "Claude fixes your own code with as few changes as possible, so you can see which line was wrong",
+      "Every mistake goes into a ranked list, and the next paper is built from the top one",
+      "A weak spot only counts as fixed after you get it right twice in a row on new questions",
+      "I built it for my own internship prep. Most of my list is still open, which is a bit painful to look at :(",
+      "Claude wrote most of the code; I used it for my own practice and changed the rules when it was not helping me learn",
+    ],
+    links: [{ label: "GitHub", url: "https://github.com/zegai0603/weakspot" }],
+    images: [
+      { src: "/images/weakspot/weak-spots.jpg", alt: "The ranked list, with the top weak spot as the next thing to practise (sample data)" },
+      { src: "/images/weakspot/correction.jpg", alt: "A marked answer: one line changed, and the weak spots it went into on the right (sample data)" },
+    ],
+  },
+  {
     id: "scrooge",
     lane: "projects",
     name: "Scrooge CRM",

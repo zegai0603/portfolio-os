@@ -98,7 +98,7 @@ export const items: Item[] = [
       "Generates 4–7x faster with the KV cache than without it",
       "Queueing the next step before reading the last token made the GPU path 1.4–1.7x faster",
       "Still 8–13% slower than Hugging Face transformers on the GPU, mostly because attention is written out by hand",
-      "Claude wrote the code; I questioned the results and dug into the numbers that didn’t add up",
+      "I questioned the results and dug into the numbers that didn’t add up",
     ],
     links: [{ label: "GitHub", url: "https://github.com/zegai0603/qwen-inference-engine" }],
     images: [

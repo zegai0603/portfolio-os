@@ -210,6 +210,16 @@ export const items: Item[] = [
     ],
   },
   {
+    id: "ai-gatekept-me-from-job",
+    lane: "blogs",
+    name: "AI gatekept me from job",
+    when: "Dec 2026",
+    what: "I wanted to go deeper on a take-home, AI told me not to, and the feedback was that it lacked depth.",
+    start: "2026-12",
+    bits: [],
+    links: [{ label: "Read", url: "/blog/ai-gatekept-me-from-job" }],
+  },
+  {
     id: "to-the-moon-2-equities",
     lane: "blogs",
     name: "To the Moon (2) - Equities",
